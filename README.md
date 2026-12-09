@@ -15,6 +15,7 @@ to perform an external operation. UI and provider integrations remain consumers.
 - [Independent source consumer](fixtures/source-consumer)
 - [Actual producer composition acceptance](fixtures/source-owner-composition)
 - [Independent Coela producer acceptance](docs/coela-producer-acceptance.md)
+- [NuxtJP Markdown integration boundary](docs/nuxtjp-document-integration.ja.md)
 - [Dependency policy](docs/dependency-updates.md)
 
 ## Verify
